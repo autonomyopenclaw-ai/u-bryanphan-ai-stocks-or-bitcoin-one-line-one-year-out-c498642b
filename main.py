@@ -6,7 +6,7 @@ import os
 # at most 180 characters, in English, calling whether AI stocks or Bitcoin
 # will outperform over the next 12 months, and why.
 
-entry = "AI stocks will outperform Bitcoin over the next 12 months because AI is building real earnings while Bitcoin is just a bet on scarcity."
+entry = "AI stocks will beat Bitcoin over the next 12 months — AI is shipping real earnings while Bitcoin is still just a bet on scarcity."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
